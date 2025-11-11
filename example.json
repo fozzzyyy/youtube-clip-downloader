@@ -1,0 +1,21 @@
+{
+  "url": "https://www.youtube.com/watch?v=P1iF_oHYuWQ",
+  "output_folder": "example_clips",
+  "clips": [
+    {
+      "start": "01:33:02",
+      "duration": "00:01:19",
+      "output": "jesus_squat1.mp4"
+    },
+    {
+      "start": "01:47:49",
+      "end": "01:49:27",
+      "output": "jesus_squat2.mp4"
+    },
+    {
+      "start": "02:05:45",
+      "end": "02:08:05",
+      "output": "jesus_squat3.mp4"
+    }
+  ]
+}
